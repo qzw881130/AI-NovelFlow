@@ -13,9 +13,11 @@ AI 驱动的小说转视频平台
 - [AI-NovelFlow V2 GitHub 私有仓库](https://github.com/AI-NovelFlow/AI-NovelFlow-V2)
 - [付费开源动画制作流程（B 站）](https://www.bilibili.com/video/BV1H4xt6SETa)
 
-**加入方式**　添加微信 `qianzhiwei5921`（也可扫描下方海报中的二维码），一次性支付 **50 元人民币**，并提供你的 GitHub 用户名。收到后会为该账号开通 V2 私有仓库的访问权限。
+**正式版价格**　自 **2026 年 12 月 1 日**起，一次性支付 **399 元人民币**，终身使用。
 
-<img src="docs/ai-novelflow-v2-poster.png" alt="AI-NovelFlow V2 付费开源介绍及微信联系二维码" width="720">
+**加入方式**　添加微信 `qianzhiwei5921`（也可扫描下方海报中的二维码）。付款后提供你的 GitHub 用户名，即可开通 V2 私有仓库的访问权限。
+
+<img src="docs/ai-novelflow-v2-poster.png" alt="AI-NovelFlow V2 正式版宣传海报及微信联系二维码" width="720">
 
 ## 项目概述
 
